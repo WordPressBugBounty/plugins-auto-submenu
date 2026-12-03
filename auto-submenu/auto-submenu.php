@@ -3,13 +3,13 @@
  * Plugin Name: Auto Submenu - Free
  * Plugin URI: https://wordpress.telodelic.nl/auto-submenu
  * Description: Dynamic menus: Add a page to your menu and then let WordPress automatically add the child pages.
- * Version: 1.0.7
+ * Version: 1.0.8
  * Author: Diana van de Laarschot
  * Author URI: https://wordpress.telodelic.nl
  * License: GPL-2.0-or-later
  * License URI: https://www.gnu.org/licenses/gpl-2.0.html
  * Requires at least: 5.4
- * Tested up to: 7.1
+ * Tested up to: 7.2
  * Requires PHP: 7.4
  * Text Domain: auto-submenu
  */
@@ -60,12 +60,6 @@ class ASM_Manager_Free
 
 		// Auto-update if a new plugin version is available via central wordpress.org repository
 		add_filter('auto_update_plugin', array(&$this, 'asm_auto_update_plugin'), 10, 2);
-	} // function
-
-	function ASM_Manager_Free()
-	{
-		$this->get_options();
-		$this->__construct();
 	} // function
 
 	function asm_block_core_navigation_render_inner_blocks_recursive(&$result_parent, &$original_parent, &$original_item, &$taxonomies)
